@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@font-face {
+    font-family: "AlfaSlabOne";
+    src: url("/public/fonts/AlfaSlabOne-Regular.ttf");
+    font-weight: 400;
+    font-display: swap;
+}
+@font-face {
+    font-family: "Lexend";
+    src: url("/public/fonts/Lexend-Regular.ttf");
+    font-weight: 400;
+    font-display: swap;
+}
+@font-face {
+    font-family: "Lexend";
+    src: url("/public/fonts/Lexend-Light.ttf");
+    font-weight: 300;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Lexend";
+    src: url("/public/fonts/Lexend-Bold.ttf");
+    font-weight: 600;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Lexend";
+    src: url("/public/fonts/Lexend-Black.ttf");
+    font-weight: 700;
+    font-display: swap;
+}
+
+html {
+    font-family: 'Lexend', sans-serif;
+    scroll-behavior: smooth;
+}
+
