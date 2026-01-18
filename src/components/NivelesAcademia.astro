@@ -1,29 +1,43 @@
 ---
+import {Image} from 'astro:assets';
+import imgAvanzado from '../assets/images/APAP-FOTOGRAFIA-074.jpg';
+import imgSenior from '../assets/images/APAP-FOTOGRAFIA-074.jpg';
+import imgIniciacion from '../assets/images/APAP-FOTOGRAFIA-43.jpg';
+
 const nivelesAcademia = [{
     title: "Primera Avanzado",
-    description: "¡Para jugadores que buscan mejorar su rendimiento en la cancha!",
-    // image: "/images/primera.jpg",
+    description: "¡Para jugadores que buscan mejorar su rendimiento en la cancha! (18-29 años)",
+    image: imgAvanzado,
 }, {
     title: "Senior",
-    description: "¡Para jugadores que quieren retornar al futból con el mayor rendimiento!",
-    // image: "/images/senior.jpg",
+    description: "¡Para jugadores que quieren retornar al futból con el mayor rendimiento! (30-45 años)",
+    image: imgSenior,
 }, {
-    title: "Iniciación",
-    description: "¡Para jugadores nuevos en el deporte!",
-    // image: "/images/iniciacion.jpg",
+    title: "Personalizado",
+    description: "¡Para jugadores que buscan un entrenamiento a medida! (Todas las edades)",
+    image: imgIniciacion,
 
 }];
 ---
 
-<section>
+<section id="niveles-academia" class="scroll-mt-40">
     <div class="flex flex-col items-center justify-center p-4  text-white">
-        <h2 class="text-3xl"><strong>Niveles de Academia</strong></h2>
-        <div class="flex flex-col gap-2 sm:flex-row p-2 w-full">
+        <h2 class="text-3xl p-4"><strong>Niveles de Academia</strong></h2>
+        <div class="flex flex-col gap-2 md:flex-row p-2 w-full">
             {nivelesAcademia.map((nivel) => (
-                <div class="relative group border border-black w-full h-50  sm:h-76 ">
-                <div class="absolute flex bg-[#023859] w-full justify-center">
+                <div class="relative group  w-full md:min-h-50 min-h-76 hover:shadow-2xl ">
+                    <Image 
+                src={nivel.image}
+                alt={nivel.title}
+                width={900}
+                height={720}
+                loading="lazy"
+                class="w-full h-full object-cover md:grayscale-50 hover:grayscale-0 transition-all duration-200 ease-in-out"
+                />
+                <div class="absolute top-0 left-0 flex bg-[#023859] w-full justify-center">
                     <h3 class="text-2xl">{nivel.title}</h3>
                 </div>
+                
                 <div class="absolute bottom-0 sm:opacity-0 sm:scale-95 sm:group-hover:opacity-100 group-hover:scale-100 transition-all duration-300 ease-in-out bg-[#012840] w-full p-4 rounded-t-2xl shadow-lg text-center">
                     <p class="text-sm sm:text-base text-white">
                     {nivel.description}
@@ -32,11 +46,6 @@ const nivelesAcademia = [{
             </div>
 
             ))}
-        </div>
-    </div>
-    <div class="w-full bg-[#012840] text-white">
-        <div class="p-8">
-            <h3 class="text-3xl font-black text-center">¡¡Consulta por entrenamientos personalizados!!</h3>
         </div>
     </div>
 </section>

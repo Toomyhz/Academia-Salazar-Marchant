@@ -1,0 +1,23 @@
+---
+import {Image} from 'astro:assets';
+import imgPerfil from '../assets/images/test2.jpg';
+---
+<section class="bg-[#012840] text-white py-6">
+    <div>
+        <h2 class="w-full text-3xl text-center p-2 font-bold">Entrenador</h2>
+        <div class="flex flex-col md:flex-row px-8 md:px-32 items-center">
+            <Image src={imgPerfil} alt="Perfil de José Hidalgo Pardo" class="rounded-full w-60 md:w-80 aspect-square py-3" />
+            <div class="md:p-4">
+            <p class="text-xl font-bold">José Hidalgo Pardo</p>
+            <p class="text-lg">Entrenador y fundador de la Academia Salazar Marchant, cuenta con 4 años de experiencia en fútbol formativo e iniciación, preparando jugadores de todas las edades en una de las escuelas oficiales de Universidad de Chile con mayor prestigio y reconocimiento, con más de 14 años de funcionamiento.</p>
+            <div class="flex flex-col md:flex-row gap-3 mt-4">
+                <p class="p-1 border rounded">Entrenador deportivo</p>
+                <p class="p-1 border rounded">Preparador Físico</p>
+                <p class="p-1 border rounded">Preparación física y calendario de fútbol profesional</p>
+            </div>
+        </div>
+        </div>
+        
+    </div>
+    
+</section>
