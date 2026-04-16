@@ -1,22 +1,39 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import Hero from '../components/Hero.astro';
 
+const instagramUrl = "https://www.instagram.com/la_academia.sm/";
 ---
 
 <Layout>
-    <div class="flex flex-col items-center gap-11 justify-center p-10 ">
-        <img src="/favicon.svg" alt="Logo Academia Salazar Marchant" class="w-40 h-40 ">
-        <h1 class="font-bold text-white text-4xl text-center">Academia de futbol en Paine, sitio web en desarrollo</h1>
-        <p class="text-white text-xl"> Mientras tanto, síguenos en Instagram</p>
-        <a class="inline-flex items-center justify-center rounded-full w-80 bg-[#D1EAFA] h-16 text-xl text-[#464646] hover:bg-[#B8DFF5]" href="https://www.instagram.com/la_academia.sm/" target="_blank">Instagram</a>
-    </div>
+    <Hero />
+    <section
+        class="border-t border-[var(--color-slate-blue)]/25 bg-[var(--color-teal)]/40 px-5 py-10 sm:px-8"
+        aria-label="Redes sociales"
+    >
+        <div class="mx-auto flex max-w-2xl flex-col items-center gap-4 text-center">
+            <p class="text-base leading-relaxed text-white/85">
+                ¡¡Siguenos en redes para conocer nuestros entrenamientos!!.
+            </p>
+            <a
+                href={instagramUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center justify-center rounded-full border border-[var(--color-slate-blue)]/50 bg-[var(--color-charcoal)]/60 px-8 py-3 text-base font-medium text-white transition hover:border-[var(--color-accent)] hover:text-[var(--color-accent)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-accent)]"
+            >
+                Instagram · @la_academia.sm
+            </a>
+        </div>
+    </section>
+    <footer class="mt-auto border-t border-white/10 bg-[var(--color-navy)] px-5 py-6 text-center text-sm text-white/55 sm:px-8">
+        <p>Academia de fútbol adultos · Paine, Chile</p>
+    </footer>
     <div class="sr-only">
-        <p>Academia de fútbol en Paine, Chile, dedicada a la formación deportiva de adultos.
-Entrenamientos presenciales enfocados en el desarrollo técnico, físico y formativo.
-La academia se encuentra actualmente en funcionamiento; el sitio web está en desarrollo.
-Toda la información actualizada, horarios y novedades se publican a través de Instagram.</p>
-    </div>
-    <div class="flex flex-col mt-auto h-12 justify-center items-center text-white">
-        <p>Academia de Futbol adultos | Paine, Chile</p>
+        <p>
+            Academia de fútbol en Paine, Chile, dedicada a la formación deportiva de adultos.
+            Entrenamientos presenciales los martes y jueves. Mensualidad $40.000. Martes en Av. Siete
+            Poniente 181; jueves en Cancha Linderos Park. Horarios: primer y tercer martes 20:15 a 22:00;
+            segundo y cuarto martes 21:00 a 22:00; todos los jueves 20:30 a 21:30.
+        </p>
     </div>
 </Layout>
