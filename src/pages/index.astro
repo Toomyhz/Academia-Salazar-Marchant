@@ -13,7 +13,7 @@ const instagramUrl = "https://www.instagram.com/la_academia.sm/";
     >
         <div class="mx-auto flex max-w-2xl flex-col items-center gap-4 text-center">
             <p class="text-base leading-relaxed text-white/85">
-                ¡¡Siguenos en redes para conocer nuestros entrenamientos!!.
+                ¡Síguenos en redes para conocer nuestros entrenamientos!
             </p>
             <a
                 href={instagramUrl}
@@ -28,12 +28,23 @@ const instagramUrl = "https://www.instagram.com/la_academia.sm/";
     <footer class="mt-auto border-t border-white/10 bg-[var(--color-navy)] px-5 py-6 text-center text-sm text-white/55 sm:px-8">
         <p>Academia de fútbol adultos · Paine, Chile</p>
     </footer>
-    <div class="sr-only">
+    <aside class="sr-only" aria-label="Resumen del sitio para lectores de pantalla">
+        <h2>Academia Salazar Marchant</h2>
         <p>
-            Academia de fútbol en Paine, Chile, dedicada a la formación deportiva de adultos.
-            Entrenamientos presenciales los martes y jueves. Mensualidad $40.000. Martes en Av. Siete
-            Poniente 181; jueves en Cancha Linderos Park. Horarios: primer y tercer martes 20:15 a 22:00;
-            segundo y cuarto martes 21:00 a 22:00; todos los jueves 20:30 a 21:30.
+            Academia de fútbol para adultos en Paine, Chile. Formación deportiva presencial. Mensualidad
+            cuarenta mil pesos chilenos, con entrenamientos los martes y jueves.
         </p>
-    </div>
+        <h3>Horarios</h3>
+        <ul>
+            <li>Primer y tercer martes del mes: 20:15 a 22:00.</li>
+            <li>Segundo y cuarto martes del mes: 21:00 a 22:00.</li>
+            <li>Todos los jueves: 20:30 a 21:30.</li>
+        </ul>
+        <h3>Ubicaciones</h3>
+        <ul>
+            <li>Martes: Avenida Siete Poniente 181, Paine.</li>
+            <li>Jueves: Cancha Linderos Park.</li>
+        </ul>
+        <p>WhatsApp +56 9 8810 1696. Instagram: @la_academia.sm</p>
+    </aside>
 </Layout>
