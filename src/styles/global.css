@@ -33,6 +33,14 @@
     font-display: swap;
 }
 
+:root {
+    --color-accent: #7798d9;
+    --color-navy: #011c40;
+    --color-slate-blue: #7394bf;
+    --color-teal: #062f40;
+    --color-charcoal: #262626;
+}
+
 html {
     font-family: 'Lexend', sans-serif;
     scroll-behavior: smooth;
